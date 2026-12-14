@@ -35,7 +35,7 @@
         </div>
     </nav>
 
-    <main class="post container accent-orange">
+    <main class="post container accent-orange" data-category="training">
         <a class="back-link" href="../index.html#now">← Back to Now &amp; Interests</a>
 
         <header class="post-header">
@@ -47,7 +47,7 @@
         </header>
 
         <article class="post-body">
-            <!-- TODO(aaron): write this post. Replace the "to be continued" block below with your content. -->
+            <!-- Shown until the first post in this category is published from /admin/. -->
             <div class="tbc">
                 <div class="tbc-lines" aria-hidden="true">
                     <span style="width: 92%"></span>
@@ -81,6 +81,7 @@
         </div>
     </footer>
 
+    <script src="../assets/js/blog.js"></script>
     <script>
         document.getElementById('year').textContent = new Date().getFullYear();
 
